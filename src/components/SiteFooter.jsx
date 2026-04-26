@@ -14,7 +14,7 @@ function SiteFooter() {
           LinkedIn
         </a>
         &nbsp; | &nbsp;
-        <a href="https://your-vercel-url.vercel.app">ITIS3135@Vercel</a>
+        <a href="https://itis3135-react-ebon.vercel.app/">ITIS3135@Vercel</a>
       </nav>
       <br />
       <p>Page built by the Owlish Owl Design Firm</p>

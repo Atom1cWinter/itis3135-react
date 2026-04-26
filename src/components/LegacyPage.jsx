@@ -55,14 +55,15 @@ function LegacyPage({ route }) {
         ? doc.body.className.split(/\s+/).filter(Boolean)
         : [];
 
-      const contentSource = doc.querySelector("main") ?? doc.body;
-      const workingContent = contentSource.cloneNode(true);
+      const contentSource = doc.body.cloneNode(true);
 
-      if (contentSource === doc.body) {
-        workingContent
-          .querySelectorAll("header, footer")
-          .forEach((el) => el.remove());
-      }
+      contentSource
+        .querySelectorAll(
+          '[data-include="components/header.html"], [data-include="components/footer.html"]',
+        )
+        .forEach((node) => node.remove());
+
+      const workingContent = contentSource.cloneNode(true);
 
       const pageBase = new URL(pageUrl, window.location.origin);
       const scripts = [];
@@ -71,9 +72,7 @@ function LegacyPage({ route }) {
         const src = scriptTag.getAttribute("src");
         if (src) {
           const resolvedSrc = resolveLegacyPath(src, pageBase);
-          if (!resolvedSrc.endsWith("/scripts/HTMLInclude.min.js")) {
-            scripts.push({ src: resolvedSrc });
-          }
+          scripts.push({ src: resolvedSrc });
         } else if (scriptTag.textContent?.trim()) {
           scripts.push({ content: scriptTag.textContent });
         }

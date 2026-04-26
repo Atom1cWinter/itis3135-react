@@ -82,6 +82,36 @@ export const allRoutes = [
     styles: defaultStyles,
   },
   {
+    path: "/converter",
+    title: "Cameron Dingle's Owlish Owl | Markdown Converter",
+    legacyFile: "converter.html",
+    styles: defaultStyles,
+  },
+  {
+    path: "/drum",
+    title: "Cameron Dingle's Owlish Owl | Drum Machine",
+    legacyFile: "drum.html",
+    styles: defaultStyles,
+  },
+  {
+    path: "/voting",
+    title: "Cameron Dingle's Owlish Owl | Voting System",
+    legacyFile: "voting.html",
+    styles: defaultStyles,
+  },
+  {
+    path: "/bank",
+    title: "Cameron Dingle's Owlish Owl | Banking Management System",
+    legacyFile: "bank.html",
+    styles: defaultStyles,
+  },
+  {
+    path: "/weather",
+    title: "Cameron Dingle's Owlish Owl | Weather App",
+    legacyFile: "weather.html",
+    styles: defaultStyles,
+  },
+  {
     path: "/review1",
     title: "Cameron Dingle's Owlish Owl | FCC Responsive Web Design",
     legacyFile: "review1.html",
@@ -111,8 +141,11 @@ export const secondaryNavLinks = [
   { label: "Inventory", to: "/inventory" },
   { label: "Technical Documentation", to: "/documentation" },
   { label: "Product", to: "/product" },
-  { label: "FCC Responsive Cert", to: "/review1" },
-  { label: "FCC JavaScript Cert", to: "/review2" },
+  { label: "Markdown Converter", to: "/converter" },
+  { label: "Drum Machine", to: "/drum" },
+  { label: "Voting System", to: "/voting" },
+  { label: "Banking Management System", to: "/bank" },
+  { label: "Weather App", to: "/weather" },
 ];
 
 export const legacyPathToRoute = Object.fromEntries(
