@@ -131,6 +131,7 @@ export const mainNavLinks = [
   { label: "Gallery", to: "/gallery" },
   { label: "Highlight", to: "/highlight" },
   { label: "Instructions", to: "/instructions" },
+  { label: "Slideshow", to: "/slideshow" },
 ];
 
 export const secondaryNavLinks = [
